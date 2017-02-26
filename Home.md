@@ -1,5 +1,11 @@
 # SoDogeMuchWorld wiki!
 
+##### Meeskond
+* Paul Pung
+* Endrik Tombak
+* Mihkel Vaino
+
+
 #### Etapp 1.
 
 #### Etapp 2.
