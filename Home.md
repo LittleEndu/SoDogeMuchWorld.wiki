@@ -7,6 +7,7 @@
 
 
 #### Etapp 1.
+* [Projektiplaan](https://github.com/LittleEndu/SoDogeMuchWorld/wiki/Projektiplaan)
 
 #### Etapp 2.
 
