@@ -1,0 +1,1 @@
+![Pilt1](https://github.com/LittleEndu/SoDogeMuchWorld/blob/master/M%C3%A4ngud.png)
