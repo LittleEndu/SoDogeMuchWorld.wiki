@@ -2,7 +2,7 @@
 PHP, MySQL, HTML, CSS ja javascript.
 # Meeskonna ja rolli kirjeldus:
 Meie meeskond on ilma juhita. Proovime jagada rühma vahel ülesandeid koguaeg võrdselt ja nii, et kõik saaksid tegeleda erisuguste ülesannetega. Põhiliselt teeme ülesandeid kodus, aga kui väga vaja siis saame kokku.
-# kava (149p):
+# kava (154p):
 ## 1.etapp(10p):
 
 * 1.10. Rakenduse koodirepositooriumi üles seadmine(1p)
@@ -67,11 +67,12 @@ Meie meeskond on ilma juhita. Proovime jagada rühma vahel ülesandeid koguaeg v
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine(3p)
 
-## 6.etapp(30p)
+## 6.etapp(35p)
 
 * 3.2.Päringute arvu ja mahu piiramine (6p)
 * 3.3. Automaattestid (6p)
 * 3.4. Jõudlustestid (6p)
+* Funktsionaalsus (5p)
 * (X)HTML kehtivus (2p) 
 * CSS kehtivus (2p) 
 * Kujundus, sisu ja loogika on eraldatud (2p) 
@@ -87,5 +88,5 @@ Meie meeskond on ilma juhita. Proovime jagada rühma vahel ülesandeid koguaeg v
 * Vastavus WCAG 2.0 standardile (1p)
 * Veebilehitsejate tugi(1p)
 * Aknasuuruste tugi (1p)
-* Heade praktikate järgimine(3p)
+* Heade praktikate järgimine (3p)
 
