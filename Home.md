@@ -7,8 +7,9 @@
 
 
 #### Etapp 1.
+* Rakenduse koodirepositooriumi üles seadmine
 * [Projektiplaan](https://github.com/LittleEndu/SoDogeMuchWorld/wiki/Projektiplaan)
-
+* [Prototüüp](https://github.com/LittleEndu/SoDogeMuchWorld/wiki/Protot%C3%BC%C3%BCp)
 #### Etapp 2.
 
 #### Etapp 3.
