@@ -1,4 +1,4 @@
-# Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada:
+# Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada:
 PHP, MySQL, HTML, CSS ja javascript.
 # Meeskonna ja rolli kirjeldus:
 Meie meeskond on ilma juhita. Proovime jagada rühma vahel ülesandeid koguaeg võrdselt ja nii, et kõik saaksid tegeleda erisuguste ülesannetega. Põhiliselt teeme ülesandeid kodus, aga kui väga vaja siis saame kokku.
